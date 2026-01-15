@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iron Oath Data Protector</title>
+  <link rel="stylesheet" href="./popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Data Protector</h1>
+      <p class="subtitle">Iron Oath Extension</p>
+    </header>
+
+    <main>
+      <form id="urlForm" class="form">
+        <div class="form-group">
+          <label for="urlInput">URL to Process</label>
+          <input
+            type="url"
+            id="urlInput"
+            name="url"
+            placeholder="https://example.com"
+            required
+            class="input"
+          />
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary">
+          Submit
+        </button>
+      </form>
+
+      <div id="status" class="status">
+        <p id="statusText">Ready</p>
+      </div>
+
+      <div id="result" class="result hidden">
+        <h3>Result</h3>
+        <p id="resultText"></p>
+      </div>
+    </main>
+
+    <footer>
+      <p class="version">v1.0.0</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./popup.ts"></script>
+</body>
+</html>
